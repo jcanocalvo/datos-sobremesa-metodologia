@@ -37,7 +37,7 @@ Descarga: 7 de diciembre de 2026.
 - **Producción por minuto y por posesión:** sumas de puntos, rebotes y asistencias de toda la liga entre minutos jugados o entre posesiones en pista. La comparación por posesión es casi la misma cuenta dividida entre el ritmo, así que no es una prueba independiente: solo confirma que el extra por minuto coincide con el extra de ritmo.
 - **Efecto listón:** solo actuaciones de 30 a 34 minutos, para comparar con los mismos minutos. Para cada listón de 4 a 12, calculo qué parte de las actuaciones llega a ese valor en dos categorías a la vez.
 - **Mismas posesiones, entre un 25% y un 50% más:** cocientes por tramos de posesiones en pista de 50 o más, donde la NBA hace el 96% de sus dobles-dobles (50-59: 1,26; 60-69: 1,30; 70 o más: 1,47).
-- **Lo que queda sin explicar, entre un 15% y un 70%:**
+- **Lo que queda sin explicar, entre un 14% y un 70%:**
   - Euroliga con el reparto de posesiones de la NBA: del 4,8% al 6,4% según el supuesto para el tramo de 70 o más, frente al 8,2% de la NBA (×1,28 a ×1,69).
   - NBA con el reparto de posesiones de la Euroliga: 1,73% frente a 1,51% (×1,14).
 
